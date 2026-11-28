@@ -34,7 +34,7 @@ The raw and cleaned data are not included in this repository because of their si
 
 ## Notebooks and How to Run Them
 
-1. **`[preprocessing notebook file name].ipynb`**
+1. **`[Data_Preprocessing_p.ipynb`**
    - Loads the raw files.
    - Assesses data quality.
    - Handles missing values.
