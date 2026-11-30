@@ -41,7 +41,7 @@ The raw and cleaned data are not included in this repository because of their si
    - Saves cleaned Parquet files.
    - Processes the Steam dataset (about 41 million rows) in chunks.
 
-2. **`EDA_and_Predictive_Modeling_p.ipynb`**
+2. **`EDA_and_Predictive_Modeling.ipynb`**
    - Performs exploratory data analysis.
    - Builds regression and classification models.
    - Applies K-Means clustering.
